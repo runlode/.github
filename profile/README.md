@@ -20,7 +20,7 @@
 
 | Step | What happens |
 | --- | --- |
-| **1. Connect a wallet** | Sign in on Robinhood Chain (chain ID 4663). The wallet is your account. |
+| **1. Connect a wallet** | Sign in on Elysium (chain ID 99901). Your wallet is asked to switch to it, or add it, when you connect. The wallet is your account. |
 | **2. Mine** | `/mine` runs proof-of-work in the browser on WebGPU, with CPU as the fallback. Every share is verified on the server. Difficulty adapts per device, and each share pays in proportion to its work. |
 | **3. Redeem** | 1 CR = US$0.01 of AI balance. The minimum redemption is 5 CR, and decimals are allowed above it. |
 | **4. Run models** | Use `/play` for a streaming chat with per-reply token and cost counts, or call the API with a personal key from `/keys`. Both draw from the same balance. |
